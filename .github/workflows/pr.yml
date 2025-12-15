@@ -37,7 +37,7 @@ jobs:
         id: cache-ndk
         env:
           cache-name: ndk-r25b-cache
-        uses: actions/cache@v4
+        uses: actions/cache@v5
         with:
           path: /usr/local/lib/android/sdk/ndk/27.1.12297006
           key: build-${{ env.cache-name }}
